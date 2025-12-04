@@ -1,0 +1,1 @@
+# MindSprint-quiz-platform
